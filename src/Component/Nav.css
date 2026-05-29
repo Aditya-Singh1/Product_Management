@@ -1,0 +1,24 @@
+.Header{
+    width: 100%;
+    height:100px;
+     
+    display: inline;
+    background-color: teal;
+    display: flex;
+    gap: 1%;
+    align-items: center;
+    justify-content: right;
+
+
+    
+}
+.Header .navLink{
+    text-decoration: none;
+    margin: 3%;
+    font-size: 20px;
+    color: whitesmoke;
+    font-weight: 800;
+
+}
+
+ 

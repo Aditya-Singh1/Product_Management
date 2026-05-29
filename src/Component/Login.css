@@ -1,0 +1,30 @@
+.LoginForm{
+    background-color:aliceblue;
+    width: 400px;
+    margin: auto;
+    margin-top:20vh;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px black;
+
+}
+
+.LoginForm input{
+width:80%;
+height:40px;
+border-radius: 5px;
+box-shadow: 2px 2px 5px black;
+}
+
+.LoginForm button{
+    background-color: green;
+    color: white;
+    border:solid transparent;
+    border-radius: 5px;
+    margin: 2%;
+}
+.LoginForm label{
+    font-size: 20px;
+    font-weight: 800;
+    text-shadow: 0px 0px 10px grey;
+}

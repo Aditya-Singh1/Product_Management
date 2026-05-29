@@ -1,0 +1,175 @@
+*{
+    padding: 0;
+    margin: 0;
+  }
+  
+  body{
+    background: rgb(159, 158, 158);
+  }
+  nav{
+    background: blueviolet;
+    height: 40px;
+    padding-top: 13px;
+  }
+  
+  nav a{
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+  }
+  .form-div{
+  
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    width: 250px;
+    padding: 10px;
+    
+    box-shadow: 0px 10px 250px rgb(239, 239, 242) ;
+  }
+  
+  body {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fad3d3, #ccccf5, #ebe1cd, #cff2cf);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+  }
+  
+  
+  @keyframes gradientBG {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+  }
+  
+  nav {
+    background: linear-gradient(90deg, #6a11cb, #2575fc);
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    transition: color 0.3s; 
+  }
+  
+  nav a:hover {
+    color: #ffdb58;
+  }
+  
+  .main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+  }
+  
+  .form-div {
+    background: white;
+    height: 570px;
+    width: 300px;
+    padding: 30px 20px;
+    
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+  }
+  
+  .form-product {
+    background: white;
+    height: 590px;
+    width: 300px;
+    padding: 30px 20px;
+    
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+  }
+  .form-div:hover {
+    transform: translateY(-5px);
+  }
+  
+  .login{
+    background: white;
+    height: 330px;
+    width: 320px;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+  }
+  
+  input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s;
+  }
+  
+  input:focus, select:focus {
+    border-color: #6a11cb;
+  }
+  
+  .box {
+    padding: 5px 0;
+  }
+  
+  
+   
+  
+  
+  input{
+    width: 250px;
+    padding: 5px;
+  }
+  .box{
+      padding: 5px;
+  }
+  
+  .main{
+    display: flex;
+    justify-content: center;
+    
+  }
+  
+  select{
+    width: 100%;
+    padding: 5px;
+  }
+  
+  button{
+    width: 150px;
+    margin-left: 15%;
+    
+  }
+  
+  
+  
+  nav h2{
+    margin-right: 600px;
+    color: rgb(54, 7, 69);
+  }
+  .divtable{
+  margin-top: 50px;
+  width: 1100px;
+  margin-left: 200px;
+  }
+  
+  .divtable button{
+    
+    margin-bottom: 10px;
+    border-radius: none;
+  }
+  
+  
+  
